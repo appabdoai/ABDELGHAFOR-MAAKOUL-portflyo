@@ -55,15 +55,15 @@ const services: TService[] = [
     icon: web,
   },
   {
-    title: "React Native Developer",
+    title: "Mobile App Developer",
     icon: mobile,
   },
   {
-    title: "Backend Developer",
+    title: "Software Developer",
     icon: backend,
   },
   {
-    title: "Content Creator",
+    title: "Advertising Image Creator",
     icon: creator,
   },
 ];
@@ -125,55 +125,49 @@ const technologies: TTechnology[] = [
 
 const experiences: TExperience[] = [
   {
-    title: "React.js Developer",
-    companyName: "Starbucks",
+    title: "Full Stack Web Developer",
+    companyName: "Simplon Academy",
     icon: starbucks,
     iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    date: " 4 months",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "During this period, I learned a lot about web development, including both front-end and back-end technologies. I worked with React for front-end development and Laravel for back-end development. The training lasted 4 months.",
+      "We also learned how to present our projects effectively, communicate with others, and collaborate as a team. In addition, we were introduced to important tools such as XAMPP, Composer, GitHub, APIs, and Netlify.",
+      "We developed strong communication skills and learned how to work efficiently within a team. Honestly, this period was a great experience, especially in terms of learning and personal growth.",
+      
     ],
   },
   {
-    title: "React Native Developer",
-    companyName: "Tesla",
+    title: "Experience in Android App Development",
+    companyName: "google play",
     icon: tesla,
     iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    date: "2026",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "I have worked on several Android applications and learned mostly on my own. Whenever I faced a problem, I worked through it and found solutions. After a long period of learning and practice, I was able to develop an application that solves a real problem and publish it on Google Play Store.",
+      
     ],
   },
   {
-    title: "Web Developer",
-    companyName: "Shopify",
+    title: "Desktop Application Development",
+    companyName: "SoftAtlas",
     icon: shopify,
     iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
+    date: "",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "I have developed several free desktop applications with simple user interfaces that solve problems for users. All of them are available on my website: appsoftatlas.netlify.app",
+      
     ],
   },
   {
-    title: "Full stack Developer",
-    companyName: "Meta",
+    title: "Marketing",
+    companyName: "",
     icon: meta,
     iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
+    date: "",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "I have learned several skills, including how to التعامل مع العملاء (deal with clients) and create advertising visuals. Recently, I have mastered creating professional and distinctive AI-generated video ads.",
+      
     ],
   },
 ];
@@ -207,9 +201,9 @@ const testimonials: TTestimonial[] = [
 
 const projects: TProject[] = [
   {
-    name: "Car Rent",
+    name: "E-commerce Website",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "This is a website with a beautiful interface dedicated to selling women’s clothing. What makes it unique is that it is connected to a server that publishes images instantly.",
     tags: [
       {
         name: "react",
@@ -225,7 +219,7 @@ const projects: TProject[] = [
       },
     ],
     image: carrent,
-    sourceCodeLink: "https://github.com/",
+    sourceCodeLink: "https://github.com/appabdoai/forsa-deals-hub.git",
   },
   {
     name: "Job IT",
